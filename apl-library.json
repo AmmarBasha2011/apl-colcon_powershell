@@ -1,20 +1,20 @@
 {
-  "name": "colcon_powershell",
-  "package": "colcon-powershell",
-  "version": "1.0.0",
-  "title": "مكتبة colcon_powershell — مكتبة colcon_powershell للغة APL للغة APL",
-  "description": "مكتبة colcon_powershell للغة APL. كلمات عربية للغة APL تلف حزمة colcon_powershell.",
-  "entry": "colcon_powershell_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "colcon-powershell"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "colcon_powershell"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-colcon_powershell"
+ "name": "colcon_powershell",
+ "package": "colcon-powershell",
+ "version": "1.0.0",
+ "title": "مكتبة colcon_powershell للغة APL",
+ "description": "مكتبة colcon_powershell للغة APL. كلمات عربية للغة APL تلف حزمة colcon_powershell.",
+ "entry": "colcon_powershell_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "colcon-powershell"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "colcon_powershell"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-colcon_powershell"
 }
