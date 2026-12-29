@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة colcon_powershell للغة APL
 
 مكتبة colcon_powershell للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colcon_powershell`.
